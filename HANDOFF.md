@@ -3,7 +3,7 @@
 - Static site, hosted on GitHub Pages from this repo (main branch, root). CNAME = workhistory.us (DNS at GoDaddy). Pushing to main = live in ~1 min.
 - `index.html` = WorkHistory sales page + "Built with WorkHistory" cards (`<div class="cards">`). Card images live in `assets/<slug>.jpg`.
 - One folder per project: `<slug>/index.html` + `<slug>/images/NN.jpg` (00.jpg = cover/hero). Resize photos to ≤1800px, JPEG q82.
-- Projects: ripps, rankin, laguna (Mike's builds); aspen-motherlode, aspen-little-nell, hollywood-blue-jay, washington-estate (credited "Designed by Mike Shumard · built with Andrew Vaux").
+- Projects: south-florida, jupiter, laguna (Mike's builds); aspen-motherlode, aspen-little-nell, hollywood-blue-jay, washington-estate (credited "Designed by Mike Shumard · built with Andrew Vaux").
 - Contact on the site is email only: mike.shumard@gmail.com. No phone number.
 
 ## Next job: 2244 Avenida Salvador, San Clemente (client Ted)
