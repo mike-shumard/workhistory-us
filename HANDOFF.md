@@ -9,4 +9,5 @@
 ## Next job: 2244 Avenida Salvador, San Clemente (client Ted)
 - Mike will shoot the finished house on his iPhone (syncs to iCloud Photos on his Mac).
 - Build `avenida-salvador/` with the finished photos as the main gallery. Ted's Dec 5 2023 "SC House Pictures 1–3" emails in Mike's Gmail have construction photos for a "how it was built" section.
+- Dec 16 2026: a first version is live at `san-clemente/` with three furnished renderings (no card on index.html yet). Mike and Ted change it by asking Claude; swap in the finished photos when Mike has them.
 - Add a card to index.html. Do NOT publish the old `2244-avenida-salvador-san-clemente-site` output from the WorkHistory app; it's messy.
